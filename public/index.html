@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Sales Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1>Nexus</h1>
+            <div class="user-profile">
+                <span>Admin</span>
+                <div class="avatar"></div>
+            </div>
+        </header>
+
+        <main>
+            <div class="welcome-section">
+                <h2>Overview</h2>
+                <p>Real-time sales performance metrics.</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Revenue</h3>
+                    <div class="value" id="revenue-display">$0</div>
+                    <div class="trend positive">+12.5%</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Orders</h3>
+                    <div class="value" id="orders-display">0</div>
+                    <div class="trend positive">+5.2%</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Unique Visitors</h3>
+                    <div class="value" id="visitors-display">0</div>
+                    <div class="trend neutral">0.8%</div>
+                </div>
+            </div>
+
+            <div class="charts-section">
+                <div class="chart-card large">
+                    <h3>Revenue Growth</h3>
+                    <canvas id="revenueChart"></canvas>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

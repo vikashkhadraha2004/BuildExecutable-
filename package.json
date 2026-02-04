@@ -1,0 +1,29 @@
+{
+    "name": "simple-nodejs-project",
+    "version": "1.0.0",
+    "description": "A simple nodejs project",
+    "main": "index.js",
+    "bin": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "build": "echo 'Skipping esbuild for pkg compatibility'",
+        "package": "pkg . --targets node18-win-x64 --out-path dist",
+        "release": "npm run package"
+    },
+    "pkg": {
+        "assets": [
+            "public/**/*"
+        ],
+        "outputPath": "dist"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "esbuild": "^0.20.2",
+        "pkg": "^5.8.1"
+    },
+    "dependencies": {
+        "express": "^5.2.1"
+    }
+}
